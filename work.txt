@@ -1,1 +1,5 @@
+ HEAD
 "This line was changed in the main branch" 
+
+"This line was changed in the feature branch" 
+ feature-branch
